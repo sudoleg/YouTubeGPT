@@ -1,4 +1,4 @@
-FROM python:3.14.11-slim
+FROM python:3.15.3-slim
 
 # Set working directory
 WORKDIR /app
