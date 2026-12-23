@@ -1581,11 +1581,11 @@ wheels = [
 
 [[package]]
 name = "peewee"
-version = "4.0.9"
+version = "4.5.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ce/26/46df74ce42e0a5c7dcc9d5a18042d3f513946c952a2713e80e8a25dc68f8/peewee-4.0.9.tar.gz", hash = "sha256:ace65e01d468d2703faf3c73973200fb0a53cd899b73f054edbc4b8b93d8b1a9", size = 752371, upload-time = "2026-06-16T00:21:08.595Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/ab/958d74a7d81423b2ff245bb282435464704681d1c747352b1574b35ec4de/peewee-4.5.4.tar.gz", hash = "sha256:253ecdbb820bf1c5627d93310046c0664c7cd71c28b663059d9017287a329e46", size = 829410, upload-time = "2026-12-22T15:24:21.903Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/31/f455d289d39aa9ecf51ccacc28bcb0458ea210e66f361e56fb5b455fdf2f/peewee-4.0.9-py3-none-any.whl", hash = "sha256:a679241dece68125dfc9b6ecaa5e41e531a52d81793942150e20f9180bb91139", size = 155269, upload-time = "2026-06-16T00:21:07.162Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/6f/d28cb32e86c75c89ee18cab76178d7ee32ef276ff298a4555eed8713d5ec/peewee-4.5.4-py3-none-any.whl", hash = "sha256:813a5241a495cdc6fbd55b169d381491cd0062cdc82ccda05a9d8f51f69607d0", size = 199385, upload-time = "2026-12-22T15:24:20.894Z" },
 ]
 
 [[package]]
@@ -2703,7 +2703,7 @@ requires-dist = [
     { name = "langchain-text-splitters", specifier = "==1.1.3" },
     { name = "ollama", specifier = "==0.6.5" },
     { name = "openai-whisper", specifier = "==20250625" },
-    { name = "peewee", specifier = "==4.0.9" },
+    { name = "peewee", specifier = "==4.5.4" },
     { name = "python-dotenv", specifier = "==1.2.4" },
     { name = "pytubefix", specifier = "==10.9.0" },
     { name = "randomname", specifier = "==0.2.1" },
